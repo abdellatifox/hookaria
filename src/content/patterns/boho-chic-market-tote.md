@@ -1,123 +1,119 @@
 ---
 title: "Boho Chic Market Tote"
-excerpt: "Create a stylish and spacious market tote with this easy crochet pattern. Perfect for shopping or beach days."
+excerpt: "Create a spacious market tote with this fun Boho Chic Market Tote crochet pattern, perfect for everyday adventures."
 category: "bags"
 cover: "/images/patterns/boho-chic-market-tote.jpg"
-publishDate: 2026-12-09
+publishDate: 2026-12-19
 featured: false
 draft: false
 difficulty: "intermediate"
 hook: "5 mm (H-8)"
 yarnWeight: "Worsted (4)"
-yardage: "about 800 m"
-gauge: "14 dc and 8 rows = 10 cm"
+yardage: "about 600 m"
+gauge: "12 dc and 10 rows = 10 cm"
 time: "6–8 hours"
-sizes: ["35 × 40 cm (14 × 16 in)"]
-stitches: ["ch", "sl st", "sc", "dc", "shell"]
-materials: ["Worsted cotton-blend yarn, terracotta – about 400 m", "Worsted cotton-blend yarn, cream – about 400 m", "5 mm (H-8) crochet hook", "Tapestry needle (a big, blunt needle)", "Scissors"]
-colors: ["terracotta", "cream"]
+sizes: ["40 × 35 cm (16 × 14 in)"]
+stitches: ["ch", "sl st", "sc", "hdc", "dc"]
+materials: ["Lightweight cotton yarn in assorted earthy tones – about 600 m", "5 mm (H-8) crochet hook", "Tapestry needle (a big, blunt needle)", "Scissors"]
+colors: ["earthy tones"]
 tags: ["market tote", "boho", "intermediate"]
 seoTitle: "Boho Chic Market Tote Crochet Pattern"
-seoDescription: "Make a stylish Boho Chic Market Tote with our easy pattern. Perfect for shopping trips and beach days!"
+seoDescription: "Make your own Boho Chic Market Tote with this easy-to-follow crochet pattern, perfect for any market trip or beach day."
 ---
 
-This spacious Boho Chic Market Tote crochet pattern is perfect for your next shopping trip or beach outing. The bag features a circular bottom and a textured body made from alternating rows of double crochet and shell stitches. With its earthy tones of terracotta and cream, it not only looks stylish but also offers durability and functionality.
+This Boho Chic Market Tote crochet pattern is perfect for your everyday adventures. Whether you're heading to the market or enjoying a day at the beach, this spacious bag will hold all your essentials. We’ll explore vibrant color stripes and a decorative fringe, making the project both fun and functional.
 
-This pattern is suitable for intermediate crocheters. You'll build your skills by working with different stitch combinations and creating a sturdy bag with practical handles.
+This pattern is suitable for intermediate crocheters who have a basic understanding of stitches. You’ll enhance your skills while creating a stylish tote that reflects your unique taste!
 
-## Why You'll Love This Boho Chic Market Tote
-- Stylish design – showcases a trendy bohemian aesthetic for any outing.
-- Versatile usage – perfect for grocery shopping, beach days, or everyday errands.
-- Quick to crochet – work up faster with large yarn and a relaxed stitch pattern.
-- Durable construction – sturdy handles and textured body ensure your bag is functional and long-lasting.
+## Why You'll Love This Market Tote
+- Spacious design – large enough to carry groceries or beach gear.
+- Easy to customize – choose your own color combinations for a personal touch.
+- Bohemian style – perfect for anyone who loves a relaxed, artisanal look.
+- Sturdy construction – the twisted handles provide strength for heavy items.
 
-## Is This Pattern Good for Beginners?
-No, this pattern is designed for intermediate crocheters. You should already be comfortable with double crochet and shell stitches to successfully complete the tote.
+## Skill Level: Intermediate
+You should already know the following stitches:
+- ch – chain
+- sc – single crochet
+- dc – double crochet
+- hdc – half double crochet
+
+You’ll learn how to create a decorative fringe, giving your tote that extra flair!
 
 ## Crochet Abbreviations (US Terms)
 - ch – chain
 - sl st – slip stitch
 - sc – single crochet
+- hdc – half double crochet
 - dc – double crochet
 - sp – space
 - inc – increase
-- shell – 5 dc in the same stitch
+- BLO – back loop only
 
 ## Size and Gauge
-- Finished size: 35 × 40 cm (14 × 16 in) without handles.
-- Gauge: 14 dc and 8 rows = 10 cm (4 in).
+- Finished Size: 40 × 35 cm (16 × 14 in)
+- Gauge: 12 dc and 10 rows = 10 cm (4 in)
 
-Make sure to check your gauge for a properly sized tote. Adjust your hook size if necessary.
-
-## How to Crochet the Boho Chic Market Tote (Step by Step)
-
-### Step 1: Create the Base
-The base of the tote is worked in the round. 
-
-Round 1: Ch 2, work 8 dc into the second ch from hook. Join with sl st to the top of the first dc. (8 dc)
-
-Round 2: Ch 3 (counts as first dc), work 1 dc in the same st, then 2 dc in each st around. Join with sl st to top of beginning ch. (16 dc)
-
-Round 3: Ch 3, *dc in the next st, 2 dc in the next st; repeat from * around. Join with sl st. (24 dc)
-
-Round 4: Ch 3, *dc in the next 2 sts, 2 dc in the next st; repeat from * around. Join with sl st. (32 dc)
-
-Round 5: Ch 3, *dc in the next 3 sts, 2 dc in the next st; repeat from * around. Join with sl st. (40 dc)
-
-What’s happening? As you create the base, you’re increasing the number of stitches so the bottom remains flat and expands outward.
-
-### Step 2: Crochet the Body
-The body is worked in alternating rows of double crochet and shell stitches.
-
-Row 1: Ch 3 (counts as first dc), dc in each st around. Join with sl st. (40 dc)
+Check your gauge by working a small swatch. This ensures your tote will turn out the right size.
 
 ![Boho Chic Market Tote](/images/patterns/boho-chic-market-tote-2.jpg)
 <p class="image-note"><small><em>Please note: this picture shows an approximate result only. Every crocheter's piece turns out a little different, so your finished result may not look exactly like this photo.</em></small></p>
 
-Row 2: Ch 1, sc in the same st, *skip 2 sts, shell in the next st (5 dc); repeat from * around, ending with 1 sc in last st. Join with sl st.
+## The Pattern
 
-Row 3: Ch 3, dc in each sc around. Join with sl st. (40 dc)
+### Step 1: Create the Base
+The base is worked in rounds. 
 
-Row 4: Ch 1, sc in the same st, *skip 2 sts, shell in the next st; repeat from * around, ending with 1 sc in last st. Join with sl st.
+Round 1: Ch 4, join with sl st to form a ring.  
+Round 2: Ch 1, work 8 sc into the ring. Join with sl st to the first sc. (8 sc)  
+Round 3: Ch 1, 2 sc in each st around. Join with sl st to the first sc. (16 sc)  
+Round 4: Ch 1, *sc in next st, 2 sc in next st; repeat from * around. Join with sl st to the first sc. (24 sc)  
+Round 5: Ch 1, *sc in next 2 st, 2 sc in next st; repeat from * around. Join with sl st to the first sc. (32 sc)  
+Round 6: Ch 1, *sc in next 3 st, 2 sc in next st; repeat from * around. Join with sl st to the first sc. (40 sc)  
 
-Repeat Rows 3 and 4 until the body measures approximately 30 cm (12 in) from the base.
+### Step 2: Crochet the Body
+The body is worked in rows. 
 
-### Step 3: Add Handles
-For the handles, join yarn at the top edge of your bag. 
+Row 1: Ch 1, sc in each stitch around. Join with sl st to the first sc. (40 sc)  
+Row 2: Ch 1, *hdc in next st, dc in next st; repeat from * around. Join with sl st to the first hdc. (40 st)  
+Row 3: Ch 1, sc in each stitch around. Join with sl st to the first sc.  
+Repeat Rows 2 and 3 until the bag reaches approximately 35 cm (14 in) tall. 
 
-Row 1: Ch 1, sc in first 10 sts, ch 60 (this counts as your handle), skip the next 16 sts, sc in the next 10 sts, ch 60, skip the last 16 sts, sc in the remaining 10 sts. Join with sl st.
+### Step 3: Add the Fringe and Handles
+To add the fringe, cut several strands of yarn measuring about 20 cm (8 in). Fold each strand in half and use a slip knot to attach them along the top edge of the tote.
 
-Row 2: Ch 1, work sc along the chain to the end, join to bag with sl st. Repeat for second handle.
+#### Twisted Handles
+To create the handles, ch 90 (or desired length).  
+Row 1: Hdc in each chain across.  
+Row 2: Ch 1, turn, hdc in BLO across.  
+Fasten off and leave a long tail for sewing.  
 
-## Adding the Fringe
-Cut lengths of yarn approximately 20 cm (8 in) long. Attach fringe along the upper edge by folding a strand in half and pulling through a stitch, forming a loop. Pull the ends through the loop to secure. Repeat across the top edge.
+Attach the handles to either side of the bag with the long tail.
 
-## How to Join Your Granny Squares
-To join sections or pieces, align the edges together and use a sl st or whip stitch to connect them securely.
+## Finishing Tip: Secure Your Ends
+Fasten off all yarn ends, and weave them in using a tapestry needle. Ensure your tote is neat and tidy by securing all loose threads.
 
-## Beginner Tips for a Neat Boho Chic Market Tote
-- Use stitch markers to keep track of your rounds.
-- Count your stitches regularly to maintain even tension.
-- Practice keeping your yarn tension consistent for a neat finish.
+## Beginner Tips for a Neat Market Tote
+- Use stitch markers to keep track of your rounds and rows.
+- Count your stitches accurately to maintain the bag shape.
+- Maintain even tension by keeping your grip relaxed.
 
 ## Common Mistakes (and How to Fix Them)
-"My bag is too small." – This may be due to incorrect gauge; check your stitches and adjust your hook size to match the pattern's gauge.
+"My tote is too small." – You may not have checked your gauge. Always do a swatch before starting a larger project.  
+"My bag feels wobbly." – This can happen if you’re not working your stitches tight enough. Try using a smaller hook size.  
+"The handles feel flimsy." – Make sure to attach the handles securely, using more yarn if necessary.
 
-"I'm having trouble with the shell stitch." – Ensure you’re skipping the correct number of stitches; practice might help improve your comfort with this stitch.
-
-"The bottom is curling up." – This usually means you haven’t increased enough in the rounds; ensure you’re following your increase pattern closely.
-
-## How to Care for Your Boho Chic Market Tote
-Hand wash in cold water with mild soap. Lay flat to dry to maintain its shape and prevent deformation. 
+## How to Care for Your Market Tote
+To keep your tote looking its best, hand wash in cold water with mild soap. Lay flat to dry to maintain its shape.
 
 ## FAQ
-### How many stitches do I need for a bag?
-The number of stitches varies depending on the size and design. For this tote, you’ll need 40 dc for the body.
+### How many stitches do I need to start a tote?
+Start with 8 stitches in a magic ring, then increase as directed in the pattern. 
 
-### Can I resize this market tote?
-Yes! Adjust your starting rounds and body height to make a smaller or larger tote. 
+### Can I use different yarn for this project?
+Yes, feel free to substitute a similar weight yarn. Just keep an eye on your gauge!
 
-### How long will it take to complete this bag?
-The Boho Chic Market Tote can take about 6–8 hours to complete, depending on your skill level and speed.
+### How long does it take to make this tote?
+Depending on your skill level, this tote typically takes about 6–8 hours to complete.
 
 Looking for more projects? Check out our collection of patterns or explore matching accessories.
